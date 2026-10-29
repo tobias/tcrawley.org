@@ -100,7 +100,7 @@
       {"name": "wunderboss", "url":
        "https://github.com/projectodd/wunderboss/commits?author=tobias"}],
       "presentations": [
-          {"name": "The Infrastructure & Growth of Clojars", "url": "https://www.youtube.com/watch?v=TaX_Frr_XNA", "location": "Clojure/Conj 2026", "video": true},
+          {"name": "The Infrastructure & Growth of Clojars", "url": "https://www.youtube.com/watch?v=ZzL1k4c6Y1U", "location": "Clojure/Conj 2026", "video": true},
       {"name": "Clojure, Java 9, and You!", "url":
        "https://www.youtube.com/watch?v=4fevIDAxQAM", "location": "Clojure/West 2017", "video": true},
       {"name": "Introduction to Immutant 2", "url": "https://github.com/tobias/triclojure-immutant-preso", "location": "TriClojure 2014"},
