@@ -2,7 +2,8 @@
   "site": {
     "title": "Toby Crawley",
     "url": "http://tcrawley.org",
-    "github": "https://github.com/tobias",
+      "github": "https://github.com/tobias",
+      "linkedin": "https://www.linkedin.com/in/toby-crawley/",
     "featuredProjects": [
       {"name": "Clojars",
        "url": "https://clojars.org",
